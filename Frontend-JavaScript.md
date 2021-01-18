@@ -1,6 +1,6 @@
 Before loading your application's JavaScript, define the Shopify domain and storefront access token in your application's layout file.
 
-```
+```html
 <script>
   window.ForestShopify = window.ForestShopify || {};
   ForestShopify.domain = '<%= ENV['FOREST_SHOPIFY_DOMAIN'].presence || Rails.application.credentials[:shopify_domain] %>';
@@ -10,7 +10,7 @@ Before loading your application's JavaScript, define the Shopify domain and stor
 
 Set up the Shopify JavaScript client, using the `js-buy-sdk`.
 
-```
+```javascript
 // https://shopify.github.io/js-buy-sdk/
 
 $.ajaxSetup({ cache: true });
@@ -58,7 +58,7 @@ $(document).on('app:shopify:ready', function() {
 
 Add an items to the cart
 
-```
+```javascript
 // https://shopify.github.io/js-buy-sdk/
 // https://shopify.dev/docs/themes/ajax-api/reference/cart
 
