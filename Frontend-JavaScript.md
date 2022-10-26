@@ -16,6 +16,8 @@ Set up the Shopify JavaScript client, using the `js-buy-sdk`.
 $.ajaxSetup({ cache: true });
 
 App.pageLoad.push(function() {
+  // TODO: Update your app to specify a specific API version before deploying to production.
+  // e.g. https://sdks.shopifycdn.com/js-buy-sdk/2.17.0/index.unoptimized.umd.min.js
   $.getScript('https://sdks.shopifycdn.com/js-buy-sdk/v2/latest/index.umd.min.js', function(data, textStatus, jqxhr) {
     $(document).trigger('app:shopify:ready');
   });
